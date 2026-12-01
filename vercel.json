@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "outputDirectory": ".",
+  "cleanUrls": false,
+  "rewrites": [{ "source": "/((?!api/|assets/|fonts/|icons/|demo-mock.js|index.html|favicon.svg|manifest.webmanifest|sw.js).*)", "destination": "/index.html" }]
+}

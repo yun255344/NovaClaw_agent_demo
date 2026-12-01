@@ -1,0 +1,1 @@
+import{u as o}from"./index-BTwaxa3g.js";function u(e,t,r){const n=e*(r??1),i=t&&t!=="USD"?t:"$";return i==="$"?`$${n.toFixed(2)}`:`${i} ${n.toFixed(2)}`}function f(e){return e>=1e6?`${(e/1e6).toFixed(1)}M`:e>=1e3?`${(e/1e3).toFixed(1)}K`:String(e)}function $(){const e=o(r=>r.billingCurrency),t=o(r=>r.billingCurrencyRate);return r=>u(r,e,t)}export{f,$ as u};

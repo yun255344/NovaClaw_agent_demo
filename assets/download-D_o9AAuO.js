@@ -1,0 +1,6 @@
+import{c as s,w as c}from"./index-BTwaxa3g.js";/**
+ * @license lucide-react v0.400.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const u=s("ArrowUp",[["path",{d:"m5 12 7-7 7 7",key:"hav0vg"}],["path",{d:"M12 19V5",key:"x0mq9r"}]]);class i extends Error{constructor(a,e){super(e),this.status=a,this.name="DownloadError"}}async function l(o){const a=`下载失败 (${o.status})`,e=o.headers.get("content-type")||"";try{if(e.includes("application/json")){const t=await o.json(),n=typeof t.error=="string"?t.error:typeof t.message=="string"?t.message:null;return(n==null?void 0:n.trim())||a}if(e.startsWith("text/plain"))return(await o.text()).trim()||a}catch{}return a}function r(o,a){const e=URL.createObjectURL(o),t=document.createElement("a");t.href=e,t.download=a,t.style.display="none",document.body.appendChild(t),t.click(),document.body.removeChild(t),setTimeout(()=>URL.revokeObjectURL(e),3e3)}function w(o,a,e="text/plain;charset=utf-8"){r(new Blob([o],{type:e}),a)}async function h(o,a){const e=o.startsWith("http")?o:c(o),t=await fetch(e,{credentials:"include"});if(!t.ok)throw new i(t.status,await l(t));const n=await t.blob();r(n,a)}async function b(o,a){const t=await(await fetch(o)).blob();r(t,a)}export{u as A,i as D,h as a,w as b,b as d};

@@ -1,0 +1,16 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1024" height="1024" fill="#0E2140"/>
+  <g transform="translate(512 512) scale(0.62) translate(-512 -512)">
+    <g fill="none" stroke="#0F766E" stroke-width="54" stroke-linecap="round">
+      <path d="M 742 305 A 310 310 0 0 1 742 719"/>
+      <path d="M 742 305 A 310 310 0 0 1 742 719" transform="rotate(120 512 512)"/>
+      <path d="M 742 305 A 310 310 0 0 1 742 719" transform="rotate(240 512 512)"/>
+    </g>
+    <g fill="#5EEAD4">
+      <circle cx="822" cy="512" r="34"/>
+      <circle cx="822" cy="512" r="34" transform="rotate(120 512 512)"/>
+      <circle cx="822" cy="512" r="34" transform="rotate(240 512 512)"/>
+    </g>
+    <path d="M512 342 C530 470 554 494 682 512 C554 530 530 554 512 682 C494 554 470 530 342 512 C470 494 494 470 512 342 Z" fill="#5EEAD4"/>
+  </g>
+</svg>

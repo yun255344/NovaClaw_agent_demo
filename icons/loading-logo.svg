@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+  <style>
+    @keyframes pulse { 0%,100% { opacity: .55; transform: scale(.96); } 50% { opacity: 1; transform: scale(1); } }
+    .pulse { animation: pulse 1.4s ease-in-out infinite; transform-origin: 50% 50%; }
+  </style>
+  <image href="icon-192.png" x="24" y="24" width="112" height="112" class="pulse" />
+</svg>
